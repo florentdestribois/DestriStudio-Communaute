@@ -4,7 +4,7 @@
 
 Depuis votre dessin, ouvrez le rendu avec **Écran**. Changez la matière d’une façade et regardez le résultat dans la seconde fenêtre. Le lien reste actif pendant que vous travaillez.
 
-[Télécharger l’installateur signé](https://github.com/florentdestribois/DestriStudio-Communaute/releases/download/v2.0.10/DestriStudio-Communaute-2.0.10.exe) · [Voir les versions](https://github.com/florentdestribois/DestriStudio-Communaute/releases)
+[Télécharger l’installateur signé](https://github.com/florentdestribois/DestriStudio-Communaute/releases/download/v2.0.11/DestriStudio-Communaute-2.0.11.exe) · [Voir les versions](https://github.com/florentdestribois/DestriStudio-Communaute/releases)
 
 ## Première utilisation
 
