@@ -4,7 +4,7 @@
 
 Depuis votre dessin, ouvrez le rendu avec **Écran**. Changez la matière d’une façade et regardez le résultat dans la seconde fenêtre. Le lien reste actif pendant que vous travaillez.
 
-[Télécharger l’installateur signé](https://github.com/florentdestribois/DestriStudio-Communaute/releases/download/v2.0.11/DestriStudio-Communaute-2.0.11.exe) · [Voir les versions](https://github.com/florentdestribois/DestriStudio-Communaute/releases)
+[Télécharger l’installateur signé](https://github.com/florentdestribois/DestriStudio-Communaute/releases/download/v2.0.12/DestriStudio-Communaute-2.0.12.exe) · [Voir les versions](https://github.com/florentdestribois/DestriStudio-Communaute/releases)
 
 ## Première utilisation
 
@@ -27,4 +27,8 @@ DESTRIBOIS vous autorise à installer gratuitement cette édition sur vos postes
 
 L’installateur fournit aussi la bibliothèque de 152 objets et le manuel. Le programme peut rechercher les mises à jour une fois par jour. Pour modifier ce choix, ouvrez **Réglages** puis **À propos**. Les dessins restent sur votre poste.
 
-DESTRIBOIS signe les installateurs et les mises à jour. Pour une première installation, utilisez le fichier `.exe`. Les fichiers `.diff` et `version.json` servent au programme de mise à jour.
+DESTRIBOIS signe les installateurs et les mises à jour. Pour une première installation, utilisez le fichier `.exe`. Les fichiers `.diff` et `version-2.json` servent au programme de mise à jour.
+
+## Passer à la 2.0.12
+
+Depuis la 2.0.10 ou la 2.0.11, lancez une fois l’installateur signé de votre édition. Vous pourrez ensuite décider à chaque nouvelle version. **Télécharger et installer** lance le transfert. **Plus tard** le reporte. Le programme attend la fermeture des logiciels concernés pour terminer l’installation.
